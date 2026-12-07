@@ -1,0 +1,111 @@
+[
+    {
+      "id": "phasmophobia",
+      "name": "Phasmophobia",
+      "modes": [
+        { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 }
+      ]
+    },
+    {
+      "id": "among-us",
+      "name": "Among Us",
+      "modes": [
+        { "setup": "pc-online", "minPlayers": 4, "maxPlayers": 15 },
+        { "setup": "switch-online", "minPlayers": 4, "maxPlayers": 15 },
+        { "setup": "crossplay-online", "minPlayers": 4, "maxPlayers": 15 }
+      ]
+    },
+    {
+      "id": "minecraft-dungeons-ii",
+      "name": "Minecraft Dungeons II",
+      "modes": [
+        { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 },
+        { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 },
+        { "setup": "crossplay-online", "minPlayers": 2, "maxPlayers": 4 },
+        { "setup": "switch-couch", "minPlayers": 2, "maxPlayers": 4 }
+      ]
+    },
+    {
+      "id": "monster-hunter-world",
+      "name": "Monster Hunter: World",
+      "modes": [
+        { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 }
+      ]
+    },
+    {
+      "id": "monster-hunter-rise",
+      "name": "Monster Hunter Rise",
+      "modes": [
+        { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 },
+        { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 }
+      ]
+    },
+    {
+      "id": "monster-hunter-wilds",
+      "name": "Monster Hunter Wilds",
+      "modes": [
+        { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 },
+        { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 },
+        { "setup": "crossplay-online", "minPlayers": 2, "maxPlayers": 4 }
+      ]
+    },
+    {
+      "id": "minecraft-bedrock",
+      "name": "Minecraft: Bedrock Edition",
+      "modes": [
+        { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 8 },
+        { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 8 },
+        { "setup": "crossplay-online", "minPlayers": 2, "maxPlayers": 8 },
+        { "setup": "switch-couch", "minPlayers": 2, "maxPlayers": 4 }
+      ]
+    },
+    {
+      "id": "super-smash-bros-ultimate",
+      "name": "Super Smash Bros. Ultimate",
+      "modes": [
+        { "setup": "switch-couch", "minPlayers": 2, "maxPlayers": 8 },
+        { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 }
+      ]
+    },
+    {
+      "id": "pokemon-scarlet-violet",
+      "name": "Pokémon Scarlet / Violet",
+      "modes": [
+        { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 }
+      ]
+    },
+    {
+        "id": "final-fantasy-xiv",
+        "name": "Final Fantasy XIV",
+        "activity": "Questing and open-world FATEs / Raids and Dungeons",
+        "modes": [
+          { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 8 },
+          { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 8 },
+          { "setup": "crossplay-online", "minPlayers": 2, "maxPlayers": 8 }
+        ]
+      },
+    {
+      "id": "modern-warfare-4",
+      "name": "Call of Duty: Modern Warfare 4",
+      "activity": "DMZ starting squad / Multiplayer",
+      "modes": [
+        { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 6 },
+        { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 6 },
+        { "setup": "crossplay-online", "minPlayers": 2, "maxPlayers": 6 }
+      ]
+    },
+    {
+      "id": "meccha-chameleon",
+      "name": "Meccha Chameleon",
+      "activity": "Hide-and-seek",
+      "modes": [
+        {
+          "setup": "pc-online",
+          "minPlayers": 2,
+          "maxPlayers": 10,
+          "recommended": true
+        }
+      ]
+    }
+
+  ]

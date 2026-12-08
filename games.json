@@ -2,6 +2,7 @@
     {
       "id": "phasmophobia",
       "name": "Phasmophobia",
+      "description": "Explore haunted locations as a team, using ghost-hunting gear to gather evidence and figure out what kind of ghost you’re facing before it turns on you.",
       "modes": [
         { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 }
       ]
@@ -9,6 +10,7 @@
     {
       "id": "among-us",
       "name": "Among Us",
+      "description": "Crewmates race to finish tasks around a spaceship while secret impostors sabotage and pick them off, and in group meetings everyone argues over who’s lying and votes someone out.",
       "modes": [
         { "setup": "pc-online", "minPlayers": 4, "maxPlayers": 15 },
         { "setup": "switch-online", "minPlayers": 4, "maxPlayers": 15 },
@@ -18,6 +20,7 @@
     {
       "id": "minecraft-dungeons-ii",
       "name": "Minecraft Dungeons II",
+      "description": "Fight through mob-filled caves, ruins, and open regions together, reviving each other in tough boss battles and collecting gear to customize your hero.",
       "modes": [
         { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 },
         { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 },
@@ -28,6 +31,7 @@
     {
       "id": "monster-hunter-world",
       "name": "Monster Hunter: World",
+      "description": "Track giant creatures through a living ecosystem as a team, wear them down in long battles, and craft stronger weapons and armor from the parts you collect.",
       "modes": [
         { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 }
       ]
@@ -35,6 +39,7 @@
     {
       "id": "monster-hunter-rise",
       "name": "Monster Hunter Rise",
+      "description": "Take on huge beasts together, swinging around the battlefield with grappling insects and riding one creature to slam it into another, then craft new gear from the spoils.",
       "modes": [
         { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 },
         { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 }
@@ -43,6 +48,7 @@
     {
       "id": "monster-hunter-wilds",
       "name": "Monster Hunter Wilds",
+      "description": "Ride your mounts across vast, storm-swept lands to track down huge creatures, switching between two weapons mid-fight and crafting upgrades from each victory.",
       "modes": [
         { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 4 },
         { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 },
@@ -52,6 +58,7 @@
     {
       "id": "minecraft-bedrock",
       "name": "Minecraft: Bedrock Edition",
+      "description": "Gather resources, build shelters, and explore a shared blocky world, whether you’re surviving the night together or teaming up on giant creative builds.",
       "modes": [
         { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 8 },
         { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 8 },
@@ -62,6 +69,7 @@
     {
       "id": "super-smash-bros-ultimate",
       "name": "Super Smash Bros. Ultimate",
+      "description": "Brawl as famous video game characters on floating stages, building up damage on your opponents and knocking them off the screen to win.",
       "modes": [
         { "setup": "switch-couch", "minPlayers": 2, "maxPlayers": 8 },
         { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 }
@@ -70,6 +78,7 @@
     {
       "id": "pokemon-scarlet-violet",
       "name": "Pokémon Scarlet / Violet",
+      "description": "Explore an open world side by side, catching creatures, teaming up against tough raid bosses, and trading or battling with each other.",
       "modes": [
         { "setup": "switch-online", "minPlayers": 2, "maxPlayers": 4 }
       ]
@@ -77,6 +86,7 @@
     {
         "id": "final-fantasy-xiv",
         "name": "Final Fantasy XIV",
+        "description": "Adventure through a vast world as a party, with each player taking a role like tank, healer, or damage dealer to clear dungeons and take down raid bosses.",
         "activity": "Questing and open-world FATEs / Raids and Dungeons",
         "modes": [
           { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 8 },
@@ -87,6 +97,7 @@
     {
       "id": "modern-warfare-4",
       "name": "Call of Duty: Modern Warfare 4",
+      "description": "Squad up to loot a dangerous exclusion zone and escape alive while rival squads close in, or face off in team firefights won by eliminations and objectives.",
       "activity": "DMZ starting squad / Multiplayer",
       "modes": [
         { "setup": "pc-online", "minPlayers": 2, "maxPlayers": 6 },
@@ -97,6 +108,7 @@
     {
       "id": "meccha-chameleon",
       "name": "Meccha Chameleon",
+      "description": "Hiders paint their bodies to blend into walls and props and freeze in place, while seekers scour the map to tag every hider before time runs out.",
       "activity": "Hide-and-seek",
       "modes": [
         {
